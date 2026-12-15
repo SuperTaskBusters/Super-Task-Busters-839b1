@@ -1,4 +1,3 @@
 [build]
-  # This branch is a plain static HTML/CSS/JS site; no compilation step is needed.
-  command = ""
-  publish = "."
+  command = "npm run build"
+  publish = "dist"
