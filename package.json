@@ -1,0 +1,9 @@
+{
+  "name": "super-task-busters-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Super Task Busters website",
+  "scripts": {
+    "build": "node build.cjs"
+  }
+}
