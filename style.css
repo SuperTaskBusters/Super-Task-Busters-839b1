@@ -121,3 +121,52 @@
   .jobber-embed-slot{width:100%;padding:0}
   .jobber-embed-slot iframe{max-width:100%!important}
 }
+
+
+/* Official STB logo assets */
+.brand-image{display:flex;align-items:center;flex:0 0 auto}
+.brand-image img{display:block;width:220px;max-width:100%;height:auto;max-height:48px;object-fit:contain;object-position:left center}
+.nav-inner .brand-image{min-width:0}
+.footer-wordmark{display:inline-flex;align-items:center;flex:0 0 auto}
+.footer-logo-frame{display:inline-flex;align-items:center;justify-content:center;padding:7px 10px;border-radius:10px;background:#fff}
+.footer-logo-frame img{display:block;width:210px;max-width:100%;height:auto;object-fit:contain}
+.footer-inner .footer-wordmark{margin-right:2px}
+.footer-inner>p{color:#d1dadd}
+.hero h1{max-width:700px}
+.hero h1 span{color:var(--teal)}
+/* Two matching division cards: BridgePoint Sync and Imperial Landau */
+.division{background:var(--cream);overflow:hidden}
+.division-heading{max-width:760px;margin-bottom:38px}
+.division-heading>p{max-width:760px}
+.division-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.division-feature{min-height:370px;height:100%;padding:36px 38px;border-radius:24px}
+.division-mark{font-size:clamp(38px,4.1vw,54px)}
+.imperial-mark{font-size:clamp(35px,3.6vw,48px);letter-spacing:-1.7px}
+.imperial-feature:before{border-color:#ffffff2c}
+.division-feature:hover{transform:translateY(-4px);box-shadow:0 30px 70px #1b434d30}
+.division-feature{transition:transform .22s,box-shadow .22s}
+.division-link{margin-top:auto;padding-top:17px}
+@media(max-width:900px){
+  .brand-image img{width:195px}
+  .footer-logo-frame img{width:190px}
+  .division-cards{gap:16px}
+  .division-feature{padding:30px;min-height:355px}
+  .division-mark{font-size:39px}
+  .imperial-mark{font-size:34px}
+}
+@media(max-width:700px){
+  .brand-image img{width:185px;max-height:43px}
+  .footer-logo-frame img{width:190px}
+  .division-cards{grid-template-columns:1fr;gap:15px}
+  .division-feature{min-height:320px;padding:30px}
+  .division-mark{font-size:48px}
+  .imperial-mark{font-size:43px}
+  .footer-inner{align-items:center}
+}
+@media(max-width:430px){
+  .brand-image img{width:168px}
+  .footer-logo-frame img{width:180px}
+  .division-feature{min-height:300px;padding:26px}
+  .division-mark{font-size:43px}
+  .imperial-mark{font-size:37px}
+}
