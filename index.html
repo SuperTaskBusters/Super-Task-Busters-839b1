@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="/images/stb-icon.webp">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://d3ey4dbjkt2f6s.cloudfront.net/assets/external/work_request_embed.css" media="screen">
   <script src="script.js" defer></script>
@@ -19,8 +20,8 @@
 <body>
 <nav class="nav" id="nav" aria-label="Main navigation">
   <div class="nav-inner container">
-    <a class="brand" href="#home" aria-label="Super Task Busters home">
-      <span class="brand-mark">STB</span><span class="brand-name">SUPER TASK<br><strong>BUSTERS</strong></span>
+    <a class="brand brand-image" href="#home" aria-label="Super Task Busters home">
+      <img src="/images/stb-wordmark.webp" alt="Super Task Busters — Your Tasks, Our Mission">
     </a>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation"><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
@@ -29,7 +30,7 @@
       <li><a href="#standard">Our Standard</a></li>
       <li><a href="#bridgepoint">Property Projects</a></li>
       <li><a href="#how-it-works">How It Works</a></li>
-      <li><a class="nav-cta" href="#contact">Request a Service ↗</a></li>
+      <li><a class="nav-cta" href="#contact">Contact Us ↗</a></li>
     </ul>
   </div>
 </nav>
@@ -39,10 +40,10 @@
     <div class="container hero-content">
       <div class="hero-copy reveal">
         <div class="eyebrow"><i></i> HOME & PROPERTY SERVICES</div>
-        <h1>Home and property care.<br><span>Made easier.</span></h1>
+        <h1>Your Tasks,<br><span>Our Mission.</span></h1>
         <p class="hero-lead">Super Task Busters brings practical services, property support, and dependable solutions together under one point of contact. From everyday tasks to larger projects, tell us what you need and we’ll help establish the right next step.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Request a Service →</a>
+          <a class="btn btn-primary" href="#contact">Contact Us →</a>
           <a class="btn btn-ghost" href="#services">Explore Services ↓</a>
         </div>
         <p class="hero-note">✓ Practical solutions. Clear communication. People first.</p>
@@ -78,42 +79,42 @@
           <div class="service-icon">⌂</div><small>01 / OUTDOORS</small>
           <h3>Landscaping<br>& Gardening</h3>
           <p>Outdoor upkeep and garden care to help keep your property neat, functional, and welcoming. Service scope is confirmed for each property.</p>
-          <a href="#contact">Request this service ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
         <article class="service-card reveal">
           <div class="service-icon">✧</div><small>02 / CLEAN</small>
           <h3>Housekeeping</h3>
           <p>Cleaning and household support designed to bring freshness, order, and comfort to your living space.</p>
-          <a href="#contact">Request this service ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
         <article class="service-card reveal">
           <div class="service-icon">▤</div><small>03 / EXTERIOR</small>
           <h3>Power Washing</h3>
           <p>Exterior surface cleaning for appropriate areas such as driveways, walkways, and other suitable property surfaces.</p>
-          <a href="#contact">Request this service ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
         <article class="service-card reveal">
           <div class="service-icon">◉</div><small>04 / ON THE GO</small>
           <h3>Mobile Car Washing</h3>
           <p>Convenient vehicle-cleaning service brought to the customer's home or another agreed location.</p>
-          <a href="#contact">Request this service ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
         <article class="service-card reveal">
           <div class="service-icon">⇄</div><small>05 / MOVING</small>
           <h3>Moving Assistance</h3>
           <p>Practical help with moving-related tasks, handling belongings, and preparing or rearranging spaces.</p>
-          <a href="#contact">Request this service ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
         <article class="service-card reveal">
           <div class="service-icon">▦</div><small>06 / ORGANIZE</small>
           <h3>Home Organization</h3>
           <p>Organizing closets, storage areas, rooms, and household spaces to make them easier to use and maintain.</p>
-          <a href="#contact">Request this service ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
         <article class="service-card service-wide reveal">
           <div class="service-icon">⌁</div>
           <div><small>07 / HOME PROJECTS</small><h3>Handyman & Home Maintenance</h3><p>Minor fixes, furniture assembly, household installations, and everyday property upkeep. Larger property projects are handled through BridgePoint Sync, STB’s dedicated managed property services division.</p></div>
-          <a href="#contact">Tell us what you need ↗</a>
+          <a href="#contact">Contact Us ↗</a>
         </article>
       </div>
       <p class="footnote">Service availability and project requirements may vary by location and scope. STB reviews each request before confirming the work.</p>
@@ -151,7 +152,7 @@
     <div class="container">
       <header class="section-heading centered reveal">
         <label>WHAT GUIDES US</label>
-        <h2>The STB Standard.<br><span>Nine Pillars of Service & Integrity.</span></h2>
+        <h2>The Super Task Busters Standard.<br><span>Nine Pillars of Service & Integrity.</span></h2>
         <p>Our principles are meant to show up in everyday decisions: how we listen, how we work, how we communicate, and how we treat people.</p>
       </header>
       <div class="pillar-grid">
@@ -185,22 +186,30 @@
   </section>
 
   <section class="section division" id="bridgepoint">
-    <div class="container division-grid">
-      <div class="division-copy reveal">
-        <label> A DEDICATED STB DIVISION </label>
-        <h2>Larger property projects.<br><span>One managed experience.</span></h2>
-        <p>For more extensive property needs, Super Task Busters has a dedicated division: <strong>BridgePoint Sync</strong>.</p>
-        <p>BridgePoint provides managed property services, coordinating projects from inspection and planning through execution. It serves residential, commercial, multifamily, and hospitality properties with one point of contact throughout the process.</p>
-        <a class="btn btn-primary" href="https://bridgepointsync.com/" target="_blank" rel="noopener noreferrer">Explore BridgePoint Sync ↗</a>
+    <div class="container">
+      <header class="section-heading division-heading reveal">
+        <label>DEDICATED DIVISIONS</label>
+        <h2>Different needs.<br><span>Dedicated solutions.</span></h2>
+        <p>Super Task Busters brings everyday home and property services together. For specialized property projects and private transportation, explore the dedicated division that fits your plans. For everyday service requests, contact Super Task Busters directly.</p>
+      </header>
+      <div class="division-cards">
+        <a class="division-feature reveal" href="https://bridgepointsync.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit BridgePoint Sync — Managed Property Services">
+          <span class="division-kicker">A SUPER TASK BUSTERS DIVISION</span>
+          <span class="division-mark">BRIDGE<span>POINT</span></span>
+          <span class="division-tagline">MANAGED PROPERTY SERVICES</span>
+          <span class="division-description">Structured. Supervised. Delivered.</span>
+          <span class="division-services">PROJECTS & RENOVATIONS <i>•</i> MITIGATION <i>•</i> PROPERTY SERVICES</span>
+          <span class="division-link">VISIT BRIDGEPOINTSYNC.COM ↗</span>
+        </a>
+        <a class="division-feature imperial-feature reveal" href="https://imperiallandau.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Imperial Landau Transportation">
+          <span class="division-kicker">A SUPER TASK BUSTERS DIVISION</span>
+          <span class="division-mark imperial-mark">IMPERIAL<span> LANDAU</span></span>
+          <span class="division-tagline">PRIVATE CHAUFFEUR SERVICES</span>
+          <span class="division-description">Your Journey, Our Commitment.</span>
+          <span class="division-services">AIRPORT JOURNEYS <i>•</i> EVENTS & WEDDINGS <i>•</i> ON-DEMAND CHAUFFEUR</span>
+          <span class="division-link">VISIT IMPERIALLANDAU.COM ↗</span>
+        </a>
       </div>
-      <a class="division-feature reveal" href="https://bridgepointsync.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit BridgePoint Sync — Managed Property Services">
-        <span class="division-kicker">SUPER TASK BUSTERS</span>
-        <span class="division-mark">BRIDGE<span>POINT</span></span>
-        <span class="division-tagline">MANAGED PROPERTY SERVICES</span>
-        <span class="division-description">Structured. Supervised. Delivered.</span>
-        <span class="division-services">PROJECTS & RENOVATIONS <i>•</i> MITIGATION <i>•</i> PROPERTY SERVICES</span>
-        <span class="division-link">VISIT BRIDGEPOINTSYNC.COM ↗</span>
-      </a>
     </div>
   </section>
 
@@ -234,7 +243,9 @@
 </main>
 <footer class="footer">
   <div class="container footer-inner">
-    <a class="brand" href="#home"><span class="brand-mark">STB</span><span class="brand-name">SUPER TASK<br><strong>BUSTERS</strong></span></a>
+    <a class="footer-wordmark" href="#home" aria-label="Super Task Busters home">
+      <span class="footer-logo-frame"><img src="/images/stb-wordmark.webp" alt="Super Task Busters"></span>
+    </a>
     <p>Your Tasks, Our Mission.</p>
     <a href="#home">BACK TO TOP ↑</a>
   </div>
