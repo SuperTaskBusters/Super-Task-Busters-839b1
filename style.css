@@ -169,3 +169,12 @@
   .division-mark{font-size:43px}
   .imperial-mark{font-size:37px}
 }
+
+
+/* Final footer lockup alignment */
+.footer-inner{gap:18px;align-items:center}
+.footer-inner>p{margin:0;line-height:1.35;position:relative;top:2px}
+@media(max-width:700px){
+  .footer-inner{column-gap:18px;row-gap:12px}
+  .footer-inner>p{margin-left:0}
+}
