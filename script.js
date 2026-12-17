@@ -26,10 +26,8 @@ const reduceMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matc
 if('IntersectionObserver' in window&&!reduceMotion){
   const revealObserver=new IntersectionObserver(entries=>{
     entries.forEach(entry=>{
-      if(entry.isIntersecting){
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      }
+      const shouldShow=entry.isIntersecting&&entry.intersectionRatio>=0.12;
+      entry.target.classList.toggle('is-visible',shouldShow);
     });
   },{threshold:0.12});
 
