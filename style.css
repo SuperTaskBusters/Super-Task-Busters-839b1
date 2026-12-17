@@ -288,7 +288,7 @@ textarea:focus-visible,
 }
 .legal-updated{
   margin:12px 0 18px;
-  color:var(--muted);
+  color:#47575e;
   font-size:12px;
   font-weight:800;
 }
