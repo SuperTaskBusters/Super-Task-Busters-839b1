@@ -3,7 +3,7 @@ const path = require("node:path");
 
 const root = __dirname;
 const output = path.join(root, "dist");
-const requiredFiles = ["index.html", "style.css", "script.js"];
+const requiredFiles = ["index.html", "style.css", "script.js", "robots.txt", "sitemap.xml"];
 
 for (const file of requiredFiles) {
   const source = path.join(root, file);
