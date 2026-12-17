@@ -42,6 +42,25 @@ if(year) year.textContent=new Date().getFullYear();
 // Jobber hosts and processes the real request form; this site does not simulate submissions.
 // The page also provides a direct hosted-form link if the embedded form cannot be displayed.
 
+const jobberForm=document.querySelector('#jobberRequestForm');
+if(jobberForm){
+  const titleJobberFrames=()=>{
+    jobberForm.querySelectorAll('iframe').forEach((frame,index)=>{
+      const currentTitle=frame.getAttribute('title');
+      if(!currentTitle||!currentTitle.trim()){
+        frame.setAttribute('title',index===0?'Super Task Busters secure service request form':`Super Task Busters secure service request form ${index+1}`);
+      }
+    });
+  };
+
+  titleJobberFrames();
+
+  if('MutationObserver' in window){
+    const jobberFrameObserver=new MutationObserver(titleJobberFrames);
+    jobberFrameObserver.observe(jobberForm,{childList:true,subtree:true});
+  }
+}
+
 // Add the enhancement class only after the page scripts have initialized successfully.
 // Without JavaScript, reveal elements remain visible by default.
 document.documentElement.classList.add('js');
