@@ -21,7 +21,7 @@ if(toggle&&links){
 }
 
 const revealItems=document.querySelectorAll('.reveal');
-const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduceMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches ?? false;
 
 if('IntersectionObserver' in window&&!reduceMotion){
   const revealObserver=new IntersectionObserver(entries=>{
@@ -41,5 +41,9 @@ if('IntersectionObserver' in window&&!reduceMotion){
 const year=document.querySelector('#year');
 if(year) year.textContent=new Date().getFullYear();
 
-// The Jobber request form is intentionally not simulated.
-// Insert the account-specific embed code into #jobberRequestForm when supplied by STB's Jobber account.
+// Jobber hosts and processes the real request form; this site does not simulate submissions.
+// The page also provides a direct hosted-form link if the embedded form cannot be displayed.
+
+// Add the enhancement class only after the page scripts have initialized successfully.
+// Without JavaScript, reveal elements remain visible by default.
+document.documentElement.classList.add('js');
