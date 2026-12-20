@@ -36,3 +36,11 @@
 - Make the next action obvious for both residential and commercial visitors.
 - Build trust with accurate scope, transparent next steps, and clear expectations.
 - Avoid claims that imply automatic scheduling, guaranteed availability, or licensed capability unless verified.
+
+
+## Revenue and measurement intent
+- The operating objective is to build a qualified pipeline capable of supporting a $500/day revenue target; the website cannot guarantee that outcome.
+- Optimize for qualified residential requests, commercial inquiries, and recurring/seasonal care opportunities.
+- Measure request-intent clicks and embedded-form availability as separate events. Do not call a click or iframe load a sale or submitted lead.
+- Successful Jobber submissions and booked/paid work must be verified in Jobber/operations. Never send form contents or personal information into analytics events.
+- The Google Tag Manager container must be configured to consume the custom events `stb_request_intent` and `stb_jobber_form_loaded` before reporting them as GA4 conversions.
