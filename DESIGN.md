@@ -12,7 +12,8 @@
 - Preserve the existing STB logo artwork; never recolor or redraw it.
 - The original wordmark and shield visibly use a vivid turquoise/cyan with a dark charcoal/teal base. The yellow/gold is not the logo color; it is a complementary supporting accent.
 - Anchor the interface in deep teal/charcoal, warm white, and logo-inspired turquoise. Use accessible darker teal for primary buttons and text; reserve brighter turquoise for highlights and gold for small secondary accents.
-- Current interface tokens are brand-derived approximations from visual inspection of the source logo, not claimed exact sampled pixel values. Do not describe them as exact until a pixel-level color sample is completed.
+- Current interface tokens: `--teal: #087f89` for accessible primary actions, `--deep: #17373c` for the dark foundation, `--cyan: #00a9b5` for bright brand highlights, and `--yellow: #e7b83f` for the secondary gold accent.
+- These values are visually derived approximations from the source wordmark/shield, not claimed exact sampled pixel values. Do not describe them as exact until a pixel-level color sample is completed.
 - Avoid generic AI landing-page tropes: repeated eyebrow labels, all-caps tracking everywhere, isolated colored words in every heading, gratuitous icon tiles, card-within-card stacks, fake dashboards, excessive decorative gradients, and repeated CTAs with identical destinations.
 - Favor a distinctive, service-led editorial hierarchy, clear content grouping, and purposeful whitespace.
 
@@ -24,6 +25,9 @@
 - Every link, form, control, and heading must be inventoried before and verified after redesign.
 
 ## Quality gates
+- Hallmark v2 is an advisory review framework for this existing site, not a claim of formal certification. The official CLI/sloplint render pass has not been run because the Netlify Agent Runner is unavailable in the current team plan/credit state.
+- The existing design contains intentional brand conventions (eyebrow labels, tracked section labels, arrows on link CTAs) that conflict with parts of Hallmark's hard floor. Preserve them only where they remain part of the approved STB visual language; do not claim Hallmark compliance or certification.
+- Impeccable and Taste are applied as critique and craft guidance; actual browser inspection remains required before release.
 - Hallmark principles: preserve wiring, inventory links/forms/handlers/headings, anti-slop checks, accessibility floor, responsive render checks, and fresh review.
 - Impeccable principles: critique, audit, polish, harden; check contrast, focus, reduced motion, responsiveness, semantics, and edge cases.
 - Taste principles: deliberate art direction, coherent layout, useful copy, and actual browser review across device sizes.
