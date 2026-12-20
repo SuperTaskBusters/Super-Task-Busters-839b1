@@ -16,6 +16,7 @@
 - These values are visually derived approximations from the source wordmark/shield, not claimed exact sampled pixel values. Do not describe them as exact until a pixel-level color sample is completed.
 - Avoid generic AI landing-page tropes: repeated eyebrow labels, all-caps tracking everywhere, isolated colored words in every heading, gratuitous icon tiles, card-within-card stacks, fake dashboards, excessive decorative gradients, and repeated CTAs with identical destinations.
 - Favor a distinctive, service-led editorial hierarchy, clear content grouping, and purposeful whitespace.
+- Homepage hero art direction: use a clean, scannable service list. Do not restore the overlapping mock-page/dashboard cards or the “STB — LET'S GET IT DONE” sticker; the owner explicitly preferred a list-led visual.
 
 ## UX and content
 - Each top-level navigation item must lead to a meaningful, distinct destination.
@@ -40,7 +41,7 @@ These are project references and review standards. Their local CLI skill package
 - Impeccable principles: critique, audit, polish, harden; check contrast, focus, reduced motion, responsiveness, semantics, and edge cases.
 - Taste principles: deliberate art direction, coherent layout, useful copy, and actual browser review across device sizes.
 - Run project build and inspect rendered desktop/tablet/mobile layouts before calling work complete.
-- Contrast review: `#e7b83f` works as an accent on deep teal but not as small text on white. Use dark text on gold fills; reserve gold text for dark backgrounds. The audience-page darker gold text token `#85630b` is used on light backgrounds.
+- Contrast review: `#087f89` on white is approximately 4.76:1; `#e7b83f` on deep teal is approximately 6.87:1, but gold on white is only approximately 1.85:1. Use teal for small text on light backgrounds, reserve gold text for dark backgrounds, and use dark text on gold fills. Bright cyan should be used as an accent or on dark backgrounds rather than small text on white.
 - Do not merge or deploy to production without explicit user approval.
 
 
