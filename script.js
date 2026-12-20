@@ -64,3 +64,40 @@ if(jobberForm){
 // Add the enhancement class only after the page scripts have initialized successfully.
 // Without JavaScript, reveal elements remain visible by default.
 document.documentElement.classList.add('js');
+
+
+// Conversion measurement: record intent signals only; never collect form values or personal data.
+// GTM/GA4 must be configured to consume these custom dataLayer events.
+document.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  const href = link.getAttribute('href') || '';
+  const isRequest = /#contact$/.test(href) || /clienthub\\.getjobber\\.com\\/hubs\\//.test(href);
+  if (!isRequest) return;
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: 'stb_request_intent',
+    cta_text: (link.textContent || '').trim().replace(/\\s+/g, ' ').slice(0, 100),
+    cta_location: link.closest('nav') ? 'navigation' : (link.closest('section')?.id || 'page'),
+    page_path: window.location.pathname
+  });
+});
+
+// Record that the embedded Jobber form became available, not that a request was submitted.
+if (jobberForm && 'MutationObserver' in window) {
+  const requestFormObserver = new MutationObserver(() => {
+    const frame = jobberForm.querySelector('iframe');
+    if (frame && !frame.dataset.stbLoadTracked) {
+      frame.dataset.stbLoadTracked = 'true';
+      frame.addEventListener('load', () => {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'stb_jobber_form_loaded',
+          page_path: window.location.pathname
+        });
+      }, { once: true });
+    }
+  });
+  requestFormObserver.observe(jobberForm, { childList: true, subtree: true });
+}
