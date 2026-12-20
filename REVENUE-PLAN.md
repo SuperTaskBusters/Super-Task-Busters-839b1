@@ -9,7 +9,7 @@ Keep these measures separate:
 - **STB revenue:** the commission or coordination revenue actually earned by STB under its partner agreements.
 - **STB profit:** STB revenue minus its own operating expenses, refunds, payment costs, taxes, and other costs.
 
-The daily target is STB revenue, not partner job value and not profit.
+The daily target is STB revenue, not partner job value and not profit. At a 30-day run rate, $500/day equals $15,000 in monthly STB revenue; across 20 operating days, it equals $10,000.
 
 ## Revenue math
 
