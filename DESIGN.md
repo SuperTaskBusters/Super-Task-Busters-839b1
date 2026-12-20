@@ -40,6 +40,7 @@ These are project references and review standards. Their local CLI skill package
 - Impeccable principles: critique, audit, polish, harden; check contrast, focus, reduced motion, responsiveness, semantics, and edge cases.
 - Taste principles: deliberate art direction, coherent layout, useful copy, and actual browser review across device sizes.
 - Run project build and inspect rendered desktop/tablet/mobile layouts before calling work complete.
+- Contrast review: `#e7b83f` works as an accent on deep teal but not as small text on white. Use dark text on gold fills; reserve gold text for dark backgrounds. The audience-page darker gold text token `#85630b` is used on light backgrounds.
 - Do not merge or deploy to production without explicit user approval.
 
 
