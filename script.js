@@ -85,10 +85,10 @@ document.addEventListener('click', event => {
 });
 
 // Record that the embedded Jobber form became available, not that a request was submitted.
-if (jobberForm && 'MutationObserver' in window) {
-  const requestFormObserver = new MutationObserver(() => {
-    const frame = jobberForm.querySelector('iframe');
-    if (frame && !frame.dataset.stbLoadTracked) {
+if (jobberForm) {
+  const trackJobberFrames = () => {
+    jobberForm.querySelectorAll('iframe').forEach(frame => {
+      if (frame.dataset.stbLoadTracked) return;
       frame.dataset.stbLoadTracked = 'true';
       frame.addEventListener('load', () => {
         window.dataLayer = window.dataLayer || [];
@@ -97,7 +97,13 @@ if (jobberForm && 'MutationObserver' in window) {
           page_path: window.location.pathname
         });
       }, { once: true });
-    }
-  });
-  requestFormObserver.observe(jobberForm, { childList: true, subtree: true });
+    });
+  };
+
+  // Handle both an iframe that already exists and one injected after the page loads.
+  trackJobberFrames();
+  if ('MutationObserver' in window) {
+    const requestFormObserver = new MutationObserver(trackJobberFrames);
+    requestFormObserver.observe(jobberForm, { childList: true, subtree: true });
+  }
 }
