@@ -24,6 +24,14 @@
 - Service scope, availability, location, timing, and specialist/licensing requirements must be qualified honestly.
 - Every link, form, control, and heading must be inventoried before and verified after redesign.
 
+## Design references
+- [Hallmark v2](https://github.com/Nutlope/hallmark): anti-generic design floor, content/wiring preservation, interaction inventory, responsive review.
+- [Impeccable](https://github.com/pbakaus/impeccable): critique, accessibility, responsive hardening, polish, and implementation integrity.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill): art direction, plain-language copy, real-viewport review, and interaction checks.
+- [Awesome Design Skills](https://github.com/bergside/awesome-design-skills): curated discovery index; select only skills relevant to the current task rather than installing the whole collection.
+
+These are project references and review standards. Their local CLI skill packages have not been installed in the current coding environment. Do not claim a tool run or certification unless it is actually executed.
+
 ## Quality gates
 - Hallmark v2 is an advisory review framework for this existing site, not a claim of formal certification. The official CLI/sloplint render pass has not been run because the Netlify Agent Runner is unavailable in the current team plan/credit state.
 - The existing design contains intentional brand conventions (eyebrow labels, tracked section labels, arrows on link CTAs) that conflict with parts of Hallmark's hard floor. Preserve them only where they remain part of the approved STB visual language; do not claim Hallmark compliance or certification.
