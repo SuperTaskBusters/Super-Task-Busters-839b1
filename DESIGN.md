@@ -10,8 +10,9 @@
 
 ## Visual direction
 - Preserve the existing STB logo artwork; never recolor or redraw it.
-- Palette uses charcoal and warm neutrals with a restrained yellow/gold accent. Treat gold as a supporting accent, not a dominant fill.
-- Exact brand colors must be sampled from the original logo asset before claiming a color match. Until verified, describe gold values as provisional.
+- The original wordmark and shield visibly use a vivid turquoise/cyan with a dark charcoal/teal base. The yellow/gold is not the logo color; it is a complementary supporting accent.
+- Anchor the interface in deep teal/charcoal, warm white, and logo-inspired turquoise. Use accessible darker teal for primary buttons and text; reserve brighter turquoise for highlights and gold for small secondary accents.
+- Current interface tokens are brand-derived approximations from visual inspection of the source logo, not claimed exact sampled pixel values. Do not describe them as exact until a pixel-level color sample is completed.
 - Avoid generic AI landing-page tropes: repeated eyebrow labels, all-caps tracking everywhere, isolated colored words in every heading, gratuitous icon tiles, card-within-card stacks, fake dashboards, excessive decorative gradients, and repeated CTAs with identical destinations.
 - Favor a distinctive, service-led editorial hierarchy, clear content grouping, and purposeful whitespace.
 
@@ -28,3 +29,10 @@
 - Taste principles: deliberate art direction, coherent layout, useful copy, and actual browser review across device sizes.
 - Run project build and inspect rendered desktop/tablet/mobile layouts before calling work complete.
 - Do not merge or deploy to production without explicit user approval.
+
+
+## Commercial intent
+- The website's purpose is qualified service inquiries, not traffic for its own sake.
+- Make the next action obvious for both residential and commercial visitors.
+- Build trust with accurate scope, transparent next steps, and clear expectations.
+- Avoid claims that imply automatic scheduling, guaranteed availability, or licensed capability unless verified.
