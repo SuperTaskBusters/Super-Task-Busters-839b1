@@ -72,13 +72,13 @@ document.addEventListener('click', event => {
   const link = event.target.closest('a');
   if (!link) return;
   const href = link.getAttribute('href') || '';
-  const isRequest = /#contact$/.test(href) || /clienthub\\.getjobber\\.com\\/hubs\\//.test(href);
+  const isRequest = /#contact$/.test(href) || /clienthub\.getjobber\.com\/hubs\//.test(href);
   if (!isRequest) return;
 
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
     event: 'stb_request_intent',
-    cta_text: (link.textContent || '').trim().replace(/\\s+/g, ' ').slice(0, 100),
+    cta_text: (link.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 100),
     cta_location: link.closest('nav') ? 'navigation' : (link.closest('section')?.id || 'page'),
     page_path: window.location.pathname
   });
