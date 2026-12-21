@@ -463,3 +463,12 @@ textarea:focus-visible,
 .hero-list-footer{border-top:1px solid var(--line);padding-top:13px;margin:8px 0 0;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.6px}
 @media(max-width:700px){.hero-visual{height:auto;min-height:0;padding:22px 0 0}.hero-list-card{width:min(100%,460px);margin-inline:auto}.visual-sun{width:300px;height:300px;right:5%;top:2%}}
 @media(max-width:430px){.hero-visual{height:auto;min-height:0;padding-top:18px}.hero-list-card{padding:23px 20px 18px}.hero-list-heading h2{font-size:28px}.hero-service-list li{gap:8px;padding:11px 0}.list-copy strong{font-size:12px}.list-copy small{font-size:9px}}
+
+
+/* Customer-path refinements: readable ongoing-care copy, dot eyebrow, and visible secondary CTA. */
+.care-section .future-copy p:first-child{color:#fff}
+.path-kicker{gap:.65rem}
+.path-kicker:before{content:none}
+.path-kicker i{display:inline-block;flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:var(--yellow)}
+.path-hero .btn-ghost{color:var(--ink);background:#fff;border-color:#fff}
+.path-hero .btn-ghost:hover{background:#f1f4f4}
