@@ -23,7 +23,7 @@ Make Super Task Busters quick to understand and easy to use for every customer. 
 - Large standalone ongoing-care section and its “Care for today” headline.
 
 ## Navigation
-Use a short set of clear links: Residential, Commercial, How It Works, and Request Service. Avoid repeating homepage section labels that are no longer present.
+Use a short set of clear links: Residential, Commercial, How It Works, News & Insights, and Request Service. The publication is a public-facing editorial destination for company updates, community involvement, practical property guidance, and relevant industry news.
 
 ## Typography and accessibility
 - Keep the existing brand font families and color palette.
@@ -38,3 +38,13 @@ Use a short set of clear links: Residential, Commercial, How It Works, and Reque
 - Do not claim that a request confirms a booking, price, or service.
 - Do not promise licensed or specialist work outside appropriate arrangements.
 - Keep production untouched until the redesign is reviewed and approved.
+
+
+## News & Insights publication
+- The former Helpful Advice page is replaced by `news-insights.html`, with a clear editorial identity and chronological story-led layout.
+- The publication covers company and community updates, home and property guidance, and relevant industry developments.
+- Keep editorial categories lightweight; do not force every story into multiple overlapping categories.
+- Every future story should have an accurate title, publication date, author/source attribution where relevant, useful original content, and a dedicated article URL as the publication grows.
+- External reporting must be clearly attributed and linked to its original publisher. Distinguish STB commentary from source reporting.
+- Do not invent company announcements, donations, partnerships, dates, or images. Publish those only when STB supplies verified details and approved media.
+- The three initial property-guidance pieces are starter articles; expand them into dedicated article pages as the editorial library grows.
