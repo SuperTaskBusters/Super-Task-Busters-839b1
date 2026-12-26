@@ -611,3 +611,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .publication-category-filter.is-active{background:var(--deep);border-color:var(--deep);color:#fff}
 .publication-card[hidden],.publication-filter-empty[hidden]{display:none}
 .publication-filter-empty{margin:1.25rem 0 0;color:var(--muted);font-size:.95rem}
+
+
+/* News & Insights editorial flow: topics first, stories next, contact last */
+.publication-explore{padding-bottom:1.25rem;background:#f7f8f6}
+.publication-explore .publication-heading{align-items:center;margin-bottom:1.1rem}
+.publication-explore .publication-heading>p{margin:0}
+.publication-explore .publication-overline{font-size:.85rem}
+.publication-contact{padding:3.25rem 0;background:#fff;border-top:1px solid var(--line)}
+.publication-contact .container{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.publication-contact h2{font:700 clamp(1.8rem,3vw,2.35rem)/1.15 var(--head);margin:0 0 .5rem;color:var(--ink)}
+.publication-contact p{max-width:650px;margin:0;color:var(--muted);line-height:1.65}
+.publication-contact .btn{flex-shrink:0}
+@media(max-width:620px){.publication-explore .publication-heading{display:block}.publication-contact .container{display:block}.publication-contact .btn{margin-top:1.25rem}}
