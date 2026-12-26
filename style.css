@@ -520,3 +520,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .section{padding-top:68px;padding-bottom:68px}
 }
 @media(prefers-reduced-motion:reduce){.btn:hover,.service-card:hover,.pillar-card:hover{transform:none}}
+
+
+/* Helpful Advice and concise service-page refinements */
+.advice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.advice-card{padding:27px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.advice-category{display:block;margin-bottom:13px;color:var(--teal);font-size:12px;font-weight:900;letter-spacing:1px}
+.advice-card h3{font:700 23px/1.2 var(--head);margin:0 0 12px;color:var(--ink)}
+.advice-card p,.advice-card li{font-size:15px;line-height:1.65;color:var(--muted)}
+.advice-card ul{padding-left:20px;margin:15px 0}
+.advice-card li{padding-left:3px;margin:7px 0}
+.advice-note{padding-top:13px;border-top:1px solid var(--line);font-size:14px!important}
+.path-service .number{font-size:12px;letter-spacing:1px}
+.path-service h3{font-size:22px}
+.path-service p{font-size:15px;line-height:1.65}
+.path-page .path-hero p{font-size:18px;line-height:1.7;max-width:760px}
+.path-page .path-section> .container>h2{font-size:clamp(32px,4vw,46px);line-height:1.12}
+.path-note{font-size:14px;line-height:1.6}
+@media(max-width:900px){.advice-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.advice-grid{grid-template-columns:1fr}.advice-card{padding:23px}.path-service h3{font-size:20px}}
