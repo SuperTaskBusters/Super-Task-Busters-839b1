@@ -4,6 +4,7 @@ description: We believe caring for our homes also means caring for the
   environment around them.
 category: STB & Community
 date: 2026-12-26
+image: /images/news/stb-florida-license-plate.png
 author: Super Task Busters
 published: false
 ---
