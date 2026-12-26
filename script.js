@@ -107,3 +107,26 @@ if (jobberForm) {
     requestFormObserver.observe(jobberForm, { childList: true, subtree: true });
   }
 }
+
+
+// News & Insights category filters
+const storyFilters = document.querySelectorAll('[data-story-filter]');
+const storyCards = document.querySelectorAll('[data-story-category]');
+const filterEmpty = document.querySelector('.publication-filter-empty');
+if (storyFilters.length && storyCards.length) {
+  storyFilters.forEach(button => button.addEventListener('click', () => {
+    const selected = button.dataset.storyFilter;
+    let visibleCount = 0;
+    storyCards.forEach(card => {
+      const visible = selected === 'All stories' || card.dataset.storyCategory === selected;
+      card.hidden = !visible;
+      if (visible) visibleCount++;
+    });
+    storyFilters.forEach(filter => {
+      const active = filter === button;
+      filter.classList.toggle('is-active', active);
+      filter.setAttribute('aria-pressed', String(active));
+    });
+    if (filterEmpty) filterEmpty.hidden = visibleCount > 0;
+  }));
+}
