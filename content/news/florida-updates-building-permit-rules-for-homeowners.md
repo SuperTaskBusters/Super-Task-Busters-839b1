@@ -7,7 +7,7 @@ category: Industry Insights
 date: 2026-12-26
 image: /images/news/remodel-home.png
 author: Super Task Busters
-published: false
+published: true
 ---
 Florida has introduced a new building permit exemption for certain work valued under $7,500 on single-family homes.
 
