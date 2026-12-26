@@ -14,14 +14,20 @@ function parseStory(file) {
   const match = raw.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?([\s\S]*)$/);
   if (!match) return null;
   const data = {};
+  let currentField = null;
   for (const line of match[1].split(/\r?\n/)) {
     const field = line.match(/^([a-zA-Z_][\w-]*):\s*(.*)$/);
-    if (!field) continue;
-    let value = field[2].trim();
-    if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) value = value.slice(1, -1);
-    if (value === "true") value = true;
-    else if (value === "false") value = false;
-    data[field[1]] = value;
+    if (field) {
+      currentField = field[1];
+      let value = field[2].trim();
+      if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) value = value.slice(1, -1);
+      if (value === "true") value = true;
+      else if (value === "false") value = false;
+      data[currentField] = value;
+    } else if (currentField && /^\s+\S/.test(line) && typeof data[currentField] === "string") {
+      // YAML folded plain scalars may wrap onto indented continuation lines.
+      data[currentField] += " " + line.trim();
+    }
   }
   data.body = match[2].trim();
   return data;
