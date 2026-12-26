@@ -581,7 +581,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 
 /* Decap CMS generated story cards and article pages */
-.publication-story-image{display:block;width:100%;height:220px;object-fit:contain;background:#f7f8f6}
+.publication-story-image{display:block;width:100%;height:220px;object-fit:cover}
 .publication-feature .publication-story-image{height:280px}
 .publication-story-placeholder{min-height:190px;background:linear-gradient(135deg,#e5f1ef,#c7dcda 55%,#93b4ad)}
 .publication-empty{grid-column:1/-1;padding:3rem;border:1px dashed #b7cecf;border-radius:16px;background:#fff;text-align:center}
