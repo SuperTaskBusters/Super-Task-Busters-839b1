@@ -1,0 +1,89 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 5c5ce3a9-ab5e-411e-89b4-b1ea03c68aaa
+  branch: stb-hustle-bee-rebuild
+
+site_url: https://supertaskbusters.com
+display_url: https://supertaskbusters.com
+logo_url: /images/stb-icon.webp
+
+media_folder: "images/news"
+public_folder: "/images/news"
+
+publish_mode: simple
+
+collections:
+  - name: "news"
+    label: "News & Insights"
+    label_singular: "Story"
+    folder: "content/news"
+    create: true
+    delete: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    summary: "{{title}} — {{category}}"
+    sortable_fields: ["date", "title", "category"]
+    view_filters:
+      - label: "Published"
+        field: published
+        pattern: true
+      - label: "Drafts"
+        field: published
+        pattern: false
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+        required: true
+      - label: "Short description"
+        name: "description"
+        widget: "text"
+        required: true
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - label: "Property Care Guides"
+            value: "Property Care Guides"
+          - label: "Seasonal & Local Updates"
+            value: "Seasonal & Local Updates"
+          - label: "Industry Insights"
+            value: "Industry Insights"
+          - label: "STB & Community"
+            value: "STB & Community"
+      - label: "Publication date"
+        name: "date"
+        widget: "datetime"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        format: "YYYY-MM-DD"
+      - label: "Featured image"
+        name: "image"
+        widget: "image"
+        required: false
+      - label: "Image description (alt text)"
+        name: "image_alt"
+        widget: "string"
+        required: false
+      - label: "Author"
+        name: "author"
+        widget: "string"
+        default: "Super Task Busters"
+      - label: "Original source name"
+        name: "source_name"
+        widget: "string"
+        required: false
+      - label: "Original source URL"
+        name: "source_url"
+        widget: "string"
+        required: false
+      - label: "Publish this story"
+        name: "published"
+        widget: "boolean"
+        default: false
+        hint: "Leave off to save as a draft. Turn on only when the story is ready for the public website."
+      - label: "Article"
+        name: "body"
+        widget: "markdown"
+        required: true
