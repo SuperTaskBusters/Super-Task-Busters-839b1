@@ -121,7 +121,7 @@ const stories = fs.existsSync(newsFolder)
       const file = path.join(newsFolder, name);
       const story = parseStory(file);
       return story ? { ...story, slug: slugFromFile(name) } : null;
-    }).filter(story => story && story.published === true)
+    }).filter(Boolean)
   : [];
 stories.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
 
