@@ -78,11 +78,6 @@ collections:
         name: "source_url"
         widget: "string"
         required: false
-      - label: "Publish this story"
-        name: "published"
-        widget: "boolean"
-        default: false
-        hint: "Leave off to save as a draft. Turn on only when the story is ready for the public website."
       - label: "Article"
         name: "body"
         widget: "markdown"
