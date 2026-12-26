@@ -1,6 +1,5 @@
 backend:
   name: turbo-github
-  # Replace this with the Site ID from the STB site created in Decap Turbo.
   turbo_site_id: 5c5ce3a9-ab5e-411e-89b4-b1ea03c68aaa
   branch: stb-hustle-bee-rebuild
 
