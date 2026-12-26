@@ -136,13 +136,14 @@ const cards = stories.length ? stories.map((story, index) => {
 const latestSection = `<section class="publication-section"><div class="container"><div class="publication-heading"><div><span class="publication-overline">FROM THE STB TEAM</span><h2>Latest stories</h2></div><p>Updates and useful information from Super Task Busters.</p></div><div class="publication-grid">${cards}</div></div></section>`;
 const categories = ["Property Care Guides", "Seasonal & Local Updates", "Industry Insights", "STB & Community"];
 const categoryButtons = ['All stories', ...categories].map((category, index) => `<button type="button" class="publication-category-filter${index === 0 ? " is-active" : ""}" data-story-filter="${escapeHtml(category)}" aria-pressed="${index === 0 ? "true" : "false"}">${escapeHtml(category)}</button>`).join("");
-const listingSection = `<section class="publication-article-list"><div class="container"><div class="publication-heading"><div><span class="publication-overline">EXPLORE OUR STORIES</span><h2>News &amp; insights</h2></div><p>Choose a topic to narrow the stories above.</p></div><div class="publication-category-list" aria-label="Filter stories by category">${categoryButtons}</div><p class="publication-filter-empty" hidden>No stories are published in this category yet.</p></div></section>`;
+const listingSection = `<section class="publication-article-list publication-explore"><div class="container"><div class="publication-heading"><div><span class="publication-overline">EXPLORE OUR STORIES</span></div><p>Choose a topic to narrow the stories below.</p></div><div class="publication-category-list" aria-label="Filter stories by category">${categoryButtons}</div><p class="publication-filter-empty" hidden>No stories are published in this category yet.</p></div></section>`;
 const newsPath = path.join(output, "news-insights.html");
 let newsHtml = fs.readFileSync(newsPath, "utf8");
 const sectionStart = newsHtml.indexOf('<section class="publication-section">');
 const sectionEnd = newsHtml.indexOf('<section class="publication-note">');
 if (sectionStart === -1 || sectionEnd === -1 || sectionEnd <= sectionStart) throw new Error("Could not locate the News & Insights content sections.");
-newsHtml = newsHtml.slice(0, sectionStart) + latestSection + listingSection + newsHtml.slice(sectionEnd);
+const contactSection = `<section class="publication-contact"><div class="container"><div><h2>Have a question?</h2><p>Want to learn more about a story or discuss a property need? Get in touch with Super Task Busters.</p></div><a class="btn btn-primary" href="index.html#contact">Contact STB</a></div></section>`;
+newsHtml = newsHtml.slice(0, sectionStart) + listingSection + latestSection + contactSection + newsHtml.slice(newsHtml.indexOf("</section>", sectionEnd) + "</section>".length);
 fs.writeFileSync(newsPath, newsHtml);
 
 for (const story of stories) {
