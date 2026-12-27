@@ -44,7 +44,7 @@ Learn more or request an inspection:
 
 ### Stay Informed. Protect Your Property.
 
-Super Task Busters is committed to sharing useful information that helps homeowners and business owners make informed property-care decisions.
+Super Task Busters is committed to sharing useful information that helps homeowners and business owners make informed property care decisions.
 
 **Need assistance with your property?**
 
