@@ -6,7 +6,7 @@ description: Recent flooding across Central Florida has left homeowners and
   restoration matter.
 category: Seasonal & Local Updates
 date: 2026-12-26
-image: /images/news/fethiopia-flood-2317782.jpg
+image: /images/news/pexels-connorscottmcmanus-13865773.jpg
 author: Super Task Busters
 ---
 Flooding across Central Florida continues to affect homeowners and businesses, with some communities still facing cleanup and property damage weeks after the November floods.
